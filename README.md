@@ -12,6 +12,14 @@
   <img src="https://capsule-render.vercel.app/api?type=venom&color=00ff88&height=180&section=header&text=NULL%20VOID&fontSize=46&fontColor=000000&animation=fadeIn&stroke=00ff88&strokeWidth=2" />
 </p>
 
+---
+root@nullsec:~# whoami
+
+operator // alias: REDACTED
+clearance: BLACK
+vector: kernel / zero-day / network
+status: LISTENING
+
 
 ---
 
@@ -37,6 +45,16 @@
 ---
 
 ### 📡 LIVE TELEMETRY
+
+system:
+uptime: 1337 days
+nodes: 4 active
+packets: 0x00FF
+target: [REDACTED]
+intrusion: UNDETECTED
+
+
+---
 
 > *"The quieter you become, the more you are able to hear."*
 >
