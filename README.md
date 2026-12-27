@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2000&pause=600&color=FF1F1F&center=true&vCenter=true&width=700&lines=OPERATOR+%2F%2F+IDENTITY+REDACTED;ACCESS+GRANTED+%5B0x7F%5D;TRACE+ROUTE%3A+UNKNOWN;KERNEL+SPACE+%2F%2F+NO+WITNESSES" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2000&pause=600&color=FF1F1F&center=true&vCenter=true&width=700&lines=root%40nullsec+%2F%2F+operator;KERNEL+%26+ZERO-DAY;TRACE%3A+UNROUTABLE;SILENCE+IS+A+WEAPON" alt="Typing SVG" />
 </h1>
 
 <p align="center">
