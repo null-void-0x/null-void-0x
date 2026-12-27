@@ -1,16 +1,15 @@
-## Hi there 👋
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2200&pause=700&color=00FF88&center=true&vCenter=true&width=700&lines=OPERATOR+%2F%2F+IDENTITY+REDACTED;ACCESS+GRANTED+%5B0x7F%5D;TRACE+ROUTE%3A+UNKNOWN;KERNEL+SPACE+%2F%2F+NO+WITNESSES" alt="Typing SVG" />
+</h1>
 
-<!--
-**null-void-0x/null-void-0x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-00ff88?style=for-the-badge&logo=statuspage&logoColor=black" />
+  <img src="https://img.shields.io/badge/CLEARANCE-BLACK-ff0000?style=for-the-badge&logo=shield&logoColor=white" />
+  <img src="https://img.shields.io/badge/TRACE-UNROUTABLE-000000?style=for-the-badge&logo=torproject&logoColor=00ff88" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=00ff88&height=180&section=header&text=NULL%20VOID&fontSize=46&fontColor=000000&animation=fadeIn&stroke=00ff88&strokeWidth=2" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
