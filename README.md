@@ -12,4 +12,37 @@
   <img src="https://capsule-render.vercel.app/api?type=venom&color=00ff88&height=180&section=header&text=NULL%20VOID&fontSize=46&fontColor=000000&animation=fadeIn&stroke=00ff88&strokeWidth=2" />
 </p>
 
+
 ---
+
+### 🛰️ OPERATIONAL PROFILE
+
+| FIELD | VALUE |
+|-------|-------|
+| **Codename** | `0xDEAD` |
+| **Role** | Red Team Operator / Exploit Dev |
+| **Focus** | Memory corruption, evasion, C2, kernel |
+| **Environment** | Linux / Windows / Android |
+| **Signature** | `NULL // VOID // SILENCE` |
+| **Trace** | `UNROUTABLE` |
+
+---
+
+### ⚡ ARSENAL
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,bash,linux,git,github,vim,raspberrypi,arduino,docker,nginx" />
+</p>
+
+---
+
+### 📡 LIVE TELEMETRY
+
+> *"The quieter you become, the more you are able to hear."*
+>
+> — `NULL // VOID`
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00ff88&height=100&section=footer&text=ACCESS%20DENIED&fontSize=24&fontColor=000000&animation=twinkling" />
+</p>
+
