@@ -3,9 +3,9 @@
 </h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-ff0000?style=flat-square" />
-  <img src="https://img.shields.io/badge/CLEARANCE-BLACK-000000?style=flat-square" />
-  <img src="https://img.shields.io/badge/TRACE-UNROUTABLE-8b0000?style=flat-square" />
+  <a href="#"><img src="https://badgen.net/badge/STATUS/ONLINE/red?icon=status" alt="STATUS"></a>
+  <a href="#"><img src="https://badgen.net/badge/CLEARANCE/BLACK/black" alt="CLEARANCE"></a>
+  <a href="#"><img src="https://badgen.net/badge/TRACE/UNROUTABLE/darkred" alt="TRACE"></a>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@ root@nullsec:~# whoami
 > operator // alias: REDACTED
 > clearance: BLACK
 > vector: kernel / zero-day / network
-> status: LISTENING
+> status: FOCUSING 
 </pre>
 
 ---
@@ -48,7 +48,7 @@ root@nullsec:~# whoami
 ### 📡 LIVE TELEMETRY
 
 <pre style="color:#FF1F1F; background:#000000; padding:12px; border:1px solid #FF1F1F;">
-<b><u>system</u></b>
+system
   uptime: 1337 days
   nodes: 4 active
   packets: 0x00FF
@@ -63,5 +63,5 @@ root@nullsec:~# whoami
 > — `NULL // VOID`
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=100&section=footer&text=ACCESS%20DENIED&fontSize=24&fontColor=FF1F1F&animation=twinkling" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=FF1F1F&height=200&section=footer&text=ACCESS%20DENIED&fontSize=55&fontColor=000000&animation=twinkling&stroke=000000&strokeWidth=2" />
 </p>
